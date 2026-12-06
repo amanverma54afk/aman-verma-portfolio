@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 580" role="img" aria-label="Aman Verma initials">
+  <defs><radialGradient id="glow"><stop stop-color="#6e142a"/><stop offset="1" stop-color="#130910" stop-opacity="0"/></radialGradient><linearGradient id="ink" x2="1" y2="1"><stop stop-color="#ffb3ba"/><stop offset=".55" stop-color="#e84861"/><stop offset="1" stop-color="#77243a"/></linearGradient></defs>
+  <ellipse cx="240" cy="288" rx="238" ry="280" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#ink)" stroke-linejoin="round"><path d="M68 394 186 137 292 394h-43l-26-64H131l-28 64Z M145 298h66l-32-83Z" fill="#440f20"/><path d="M211 173h46l65 169 70-169h26L315 420Z" fill="#63182b"/></g>
+</svg>

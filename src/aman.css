@@ -1,0 +1,38 @@
+.aman-site { background: #0b0b0e; color: #f4f1ec; --edge: max(6vw, calc((100vw - 1200px)/2)); }
+.aman-site a:focus-visible { outline: 2px solid #ff5269; outline-offset: 4px; }
+.aman-nav, .aman-footer { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.2rem var(--edge); }
+.aman-nav { border-bottom:1px solid #ffffff20; background:#0a090c; }
+.aman-nav > a { font-size:1.5rem; } .aman-nav nav,.aman-actions,.aman-links { display:flex; flex-wrap:wrap; align-items:center; gap:1.4rem; }
+.aman-nav nav,.aman-links,.aman-footer { font-size:.85rem; } .aman-site a:hover { color:#ff8798; }
+.aman-hero { min-height:min(78vh,750px); position:relative; display:grid; align-items:center; overflow:hidden; isolation:isolate; padding:clamp(4rem,10vw,9rem) var(--edge); background:radial-gradient(ellipse at 79% 36%,#690e29 0,transparent 51%),linear-gradient(140deg,#130f16,#170910 75%,#0b0b0e); }
+.aman-monogram { position:absolute; right:3vw; top:50%; transform:translateY(-50%) rotate(-8deg); z-index:-1; font:italic clamp(11rem,34vw,34rem)/1 Georgia,serif; letter-spacing:-.17em; padding-right:.15em; color:#ff748610; -webkit-text-stroke:1px #ff7a8b65; }
+.aman-intro { max-width:48rem; } .aman-kicker,.aman-kind,.aman-skills dt { color:#ff7186; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.18em; }
+.aman-hero h1,.aman-section h2,.aman-project h3 { font-family:var(--font-display); font-weight:400; }
+.aman-hero h1 { margin:.22em 0 .14em; font-size:clamp(4.8rem,11vw,10.5rem); line-height:.91; text-transform:uppercase; } .aman-hero h1 em { font-family:var(--font-serif); text-transform:none; font-weight:400; }
+.aman-role { font-size:clamp(1.1rem,2.1vw,1.55rem); font-weight:600; } .aman-summary,.aman-columns p,.aman-contact > p:not(.aman-kicker),.aman-card-copy > p:not(.aman-kind) { color:#c4bec5; line-height:1.65; }
+.aman-summary { max-width:34rem; margin:1rem 0 1.6rem; } .aman-actions { gap:.65rem; }
+.aman-primary,.aman-secondary { padding:.7rem 1rem; border-radius:.35rem; font-size:.9rem; font-weight:650; } .aman-primary { background:#f4f1ec; color:#151116; } .aman-site a.aman-primary:hover { background:#fff; color:#68152b; } .aman-secondary { background:#ffffff13; border:1px solid #ffffff38; }
+.aman-section { margin:0 var(--edge); padding:clamp(2.8rem,6vw,5rem) 0; border-bottom:1px solid #ffffff22; }
+.aman-section h2 { font-size:clamp(2.6rem,5vw,4.8rem); line-height:1.05; margin:.12em 0 .42em; }
+.aman-posters,.aman-columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,3vw,2.5rem); }
+.aman-project { border:1px solid #ffffff23; border-radius:.8rem; overflow:hidden; background:#151419; display:flex; flex-direction:column; }
+.aman-art { display:grid; height:clamp(10rem,19vw,17rem); place-items:center; overflow:hidden; background:repeating-linear-gradient(115deg,transparent 0 29px,#ffffff0b 30px 31px),linear-gradient(135deg,#173f3f,#071d22); }
+.project-1 .aman-art { background:repeating-linear-gradient(20deg,transparent 0 29px,#ffffff09 30px 31px),linear-gradient(135deg,#381a3a,#6d253a); }
+.aman-planner,.aman-document { border:1px solid #ffffff56; padding:1rem 1.5rem; box-shadow:0 14px 35px #0005; border-radius:.4rem; } .aman-planner { transform:rotate(-5deg); background:#152d30; } .aman-planner span,.aman-document span { display:block; font:600 .65rem/1.4 var(--font-sans); text-transform:uppercase; letter-spacing:.14em; } .aman-planner b { font:3rem var(--font-display); color:#bcf5d8; } .aman-art i { display:block; height:3px; background:currentColor; border-radius:2px; } .aman-document { transform:rotate(6deg); min-width:9rem; background:#efdcd7; color:#422836; } .aman-document i { margin:.38rem 0; opacity:.38; } .aman-document i:nth-child(3) { width:70%; } .aman-document span { margin-top:.7rem; }
+.aman-card-copy { padding:clamp(1.2rem,3vw,2rem); flex:1; display:flex; flex-direction:column; align-items:flex-start; } .aman-project h3 { font-size:2.65rem; line-height:1.1; margin:.2em 0; } .aman-card-copy a { margin-top:auto; padding-top:1.2rem; font-weight:650; }
+.aman-columns h3 { font-family:var(--font-serif); font-size:2rem; line-height:1.1; margin-bottom:.65rem; } .aman-school { margin-top:1.1rem; } .aman-skills > div + div { margin-top:.9rem; } .aman-skills dd { margin-top:.2rem; }
+.aman-credits li { padding:1rem 0; border-top:1px solid #ffffff22; display:flex; align-items:baseline; justify-content:space-between; gap:1rem; } .aman-credits li a { font-weight:700; text-decoration:underline; text-underline-offset:.2em; } .aman-credits p,.aman-credits li > span,.aman-footer { color:#bcb6bd; } .aman-credits li > span { font-size:.8rem; text-align:right; }
+.aman-email { display:inline-block; margin:.8rem 0 1.2rem; font:clamp(1.55rem,4vw,3.4rem) var(--font-serif); overflow-wrap:anywhere; } .aman-links { gap:.8rem 1.5rem; } .aman-footer { padding-top:1.6rem; padding-bottom:1.6rem; }
+@media(max-width:680px) { .aman-site { --edge:5vw; } .aman-posters,.aman-columns { grid-template-columns:1fr; } .aman-hero { min-height:auto; } .aman-monogram { top:24%; opacity:.5; } .aman-nav nav { gap:.85rem; } .aman-footer { flex-wrap:wrap; } }
+.aman-intro-dialog { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; background: black; color: #f4f1ec; }
+.aman-intro-dialog::backdrop { background: black; }
+.aman-opening-mark { align-self: flex-start; margin-top: 5vh; padding-right: .16em; font: italic clamp(8rem, 24vmin, 22rem)/1 Georgia, serif; letter-spacing: -.15em; color: #521424; -webkit-text-stroke: 1px #ff8498; text-shadow: 0 0 70px #de35504d; }
+.aman-replay { cursor: pointer; color: #ff8798; }
+@media (prefers-reduced-motion: no-preference) {
+  .aman-project .aman-art > div { transition: transform 450ms ease; }
+  .aman-project:hover .aman-art > div, .aman-project:focus-within .aman-art > div { transform: rotate(0deg) scale(1.08); }
+}
+@media (max-width: 560px) {
+  .aman-nav { flex-wrap: wrap; }
+  .aman-nav nav { gap: .8rem; }
+}

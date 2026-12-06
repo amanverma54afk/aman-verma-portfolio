@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.local
+/.claude
+.vercel/
+.env
+.env.*
+!.env.example
+/.vscode/
+/public/
+/pic.png
+/pic1.jpeg
+/sushmita-the-series.zip
