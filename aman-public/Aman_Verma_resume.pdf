@@ -1,30 +1,25 @@
-%PDF-1.4
+%PDF-1.3
 %‚„œ”
 1 0 obj
 <<
-/Producer (pypdf)
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 2 0 obj
 <<
 /Type /Pages
 /Count 1
-/Kids [ 4 0 R ]
+/Kids [ 3 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
->>
-endobj
-4 0 obj
-<<
-/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ]
-/Contents 12 0 R
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 16 0 R ]
+/Contents 11 0 R
 /MediaBox [ 0 0 595.3039 841.8898 ]
 /Resources <<
-/Font 13 0 R
+/Font 12 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -34,7 +29,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-5 0 obj
+4 0 obj
 <<
 /A <<
 /S /URI
@@ -47,7 +42,7 @@ endobj
 /Type /Annot
 >>
 endobj
-6 0 obj
+5 0 obj
 <<
 /A <<
 /S /URI
@@ -60,7 +55,7 @@ endobj
 /Type /Annot
 >>
 endobj
-7 0 obj
+6 0 obj
 <<
 /A <<
 /S /URI
@@ -68,12 +63,12 @@ endobj
 /URI (https\072\057\057www\056linkedin\056com\057in\057amanverma04)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 166.799 706 292.978 718 ]
+/Rect [ 75.81275 706 201.99175 718 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
-8 0 obj
+7 0 obj
 <<
 /A <<
 /S /URI
@@ -81,12 +76,12 @@ endobj
 /URI (https\072\057\057github\056com\057amanverma54afk)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 306.012 706 428.505 718 ]
+/Rect [ 215.02575 706 337.51875 718 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
-9 0 obj
+8 0 obj
 <<
 /A <<
 /S /URI
@@ -99,7 +94,7 @@ endobj
 /Type /Annot
 >>
 endobj
-10 0 obj
+9 0 obj
 <<
 /A <<
 /S /URI
@@ -112,7 +107,7 @@ endobj
 /Type /Annot
 >>
 endobj
-11 0 obj
+10 0 obj
 <<
 /A <<
 /S /URI
@@ -125,22 +120,175 @@ endobj
 /Type /Annot
 >>
 endobj
-12 0 obj
+11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2086
+/Length 6092
 >>
 stream
-Gau0D>Bed\&:X)OR)`NhC\\<c>"V=YR\\W(ZtI_,Mm*@uYq:t^PEM+O^E^i[[+tr=Z:PNc+O>Eko?GM_>l5o12(\gbO5]ID!TLq?$7'Ql(gk'tr5*H#!?k`f82#!nI.qq>?:$Mr@;bVN$hZ*cgY@=OP")lML_GLa`)-s'!abRRqcE8uG]VPf"lm@+r7WPA^A`[*h_tlR'/>l%a89!C+d#-dD?t4n(``]U/8N3S85daUPQ<?l(mZsa103pc#)T?9<[r?I^0G^UOdN.q=tr!J/!c)>X1%LT+F9&&'.mr^o.9AHT^Os>*2=00$h-O&W5a$-GXac6Wt_\o\tU(+Es/o<))oF)(`^:f&-b;Lqa%q4"\qiTGU*5_O$MLnim@'*5MY#@)gT.>Bg#8_rW=K3#TV_J:GTG+Gb>3l=0*n8+1$RigdsqSW*Bs(:>G/$lunB@S<jVLnP[PVbKIAs$9'rsDQi5s+1nXk5e@Ocgl39i;eRCd`mq_n(jIX@0VHn6GCk#bfQ6s$",OP&;0IBZq.uEDUX*$?$V5.g0Dd\XD<hL<%l&\M"gK$+HgHkKlG:^Mr$mBs(Sq]ZA,)b59@@).OR/1+Y/0l@KTU$]Np"'t:=]g[s5"X"F:LC=<ArNVO.M$(W6:,L/kVSMZ4aL$('U;p^ce/,<`5NC)h\E5Aue4kokRg2RSKelYUIJ=cE\=/?rS=r-5F^SQS>CaSnZj#MPc9/#ZGVUMjD^3SLh`ChN/`iX`'b'Qcg@+C@=[u'#k\*#^lcYD%>1%90)0.:]g9klYVCqYk\5DB>o]Aq9"A"_=LnQ&NI%5f",H-]f3t^Gp5jg>6J?kYT+U"3*WD>Xp/',#oKbH$_\M+k]HpnSA,"$S-jV7_)=Eh*V@C>;?nRIfF?S'ZIet!P4uW4_Uum)4\b)Vb6l0%F<6\k(UH!S]sMKrpI^Wh=)Rulj*n,bmfe^jDtG,!rd$?H`gg'>oUTd\*8`)GS\lhDe&'gM;WtRM=?.[/g;<iena5/5+8Y-i8/_9?;lKgsWZGT)*)(L4@t%sr8[3Kt\R,#dH:_YfQ^g[I&)Fom=NN;9#tkG&]kS"oXL@qanU6(+4K&o]@l.lmms."B"MO4])V:Y8'8C_ThA.r$*tJSuY=8WMfKP9I/s:k90o5`c*UWM3dP2$/S$&A5k;tXKXb[cSpj"B&XlcAE^]=Dk]]m3l?-sq"pei+Dg0L)8G4Chl[QD?W\:`.b\ui&pj3%g`S0\+JAC;0LVZ08aj7Xm?pZb$90b3ep.lR2:_-[SLAed,RVsc:&j.XNABdkT$/o>+CWLA^E0QtfpkF>RTg^Z3Z,G*pcXo&]7FT>c4erpSkiNgJGWHT@8YS1OU5@[^9nd\nZQ1O8:L_e!)m7LcdUS@QPF*T11#gW.G/0/MZ?e)-UEPAa-;a(lYW4?p'C!tUMTP\_AWu3MbK;!r]?);VFR(9tQ][H"RM)!#Q-eOVb>3jO`BD4.HTAR"#SF+XXKCRoCchHG-mb)ASpRYT$G/r@F0$rrg6aEL:4*]R*":#:;'a5uP?B2u=)iWc,mFUZoQK<>VphtkiLMIqc$;\D!k2ld^[ET"nh9lA/qhLnd!=D?oKipH/TpY3)LlFb/e%N"rLduG\8S\Wi(T_Y;#e`fhB:q127V/$`1F5^EEA%p;<2-*C3rtrCMO?&NVC<9X"d73S'5j!\bse1S>aMFeFDC+l#/]&;'Ac;%caUUUL<7#7cl_^`C7i"G]$EhYEi2-R7c%Oud`#&ij*A8LhONf)X4@gFou]Tum$lfMEW'6B?,Z(6A[t3k:">1OpflrO/5=GYG9<#&DS-@'ErpE#`AM)$N+E[`G6\n"I4oOBB)2nj*\=cH?/ZVo[AB$ZQugNR+5$+Q-''mD1Btadn`Xe"f<<("+5(t%6&tU\K7r'1m7o"&"!lmNi;*M1i_u/K!rIVAL\H9$[p+:=54osV8)bf,W,p_b:/G^Y\5F0D1RmfnE*el)K8=]Zik:q%BabI*gLmD<:MYE21sE3*<s&+Um)M_9+hJAfejW*a>_m/7k-.tM@SJ4T="hKOVoW<<ki8_B(32$nM!f;C3NGQQ7Q`kFFM6MBiPe#oUWSS~>
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.094118 .196078 .290196 rg
+BT /F2 25 Tf 30 TL ET
+BT 1 0 0 1 211.552 767 Tm (AMAN VERMA) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 116.1685 744 Tm (Computer Science and Engineering Student | Aspiring Software Developer) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+.133333 .133333 .133333 rg
+BT 1 0 0 1 133.6772 724 Tm (Greater Noida, Uttar Pradesh | ) Tj T* ET
+.066667 .333333 .54902 rg
+BT 1 0 0 1 264.9767 724 Tm (+91 7827508135) Tj T* ET
+.133333 .133333 .133333 rg
+BT 1 0 0 1 336.5497 724 Tm ( | ) Tj T* ET
+.066667 .333333 .54902 rg
+BT 1 0 0 1 344.3017 724 Tm (itzzamanverma@gmail.com) Tj T* ET
+.066667 .333333 .54902 rg
+BT 1 0 0 1 75.8128 708 Tm (linkedin.com/in/amanverma04) Tj T* ET
+.133333 .133333 .133333 rg
+BT 1 0 0 1 201.9918 708 Tm (  |  ) Tj T* ET
+.066667 .333333 .54902 rg
+BT 1 0 0 1 215.0258 708 Tm (github.com/amanverma54afk) Tj T* ET
+.133333 .133333 .133333 rg
+BT 1 0 0 1 337.5188 708 Tm (  |  ) Tj ET
+.066667 .333333 .54902 rg
+BT 1 0 0 1 350.5528 708 Tm (aman-verma-portfolio-omega.vercel.app) Tj ET
+.094118 .196078 .290196 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 683 Tm (PROFESSIONAL SUMMARY) Tj T* ET
+.572549 .647059 .721569 RG
+.55 w
+n 54 676.5 m 541 676.5 l S
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 660 Tm (Third-year B.Tech Computer Science and Engineering student with foundational programming, web) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 645 Tm (development and database knowledge. Interested in building practical software and AI-powered) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 630 Tm (applications. Seeking a software development internship to apply programming and problem-solving skills) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 615 Tm (and gain hands-on engineering experience.) Tj T* ET
+1 1 1 rg
+n 45 80 505 528 re f*
+.094118 .196078 .290196 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 592 Tm (EDUCATION) Tj T* ET
+.572549 .647059 .721569 RG
+.55 w
+n 54 585.5 m 541 585.5 l S
+.133333 .133333 .133333 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 570 Tm (Bachelor of Technology \(B.Tech\) in Computer Science and Engineering) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 394.07 570 Tm  T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 552 Tm (Dr. A.P.J. Abdul Kalam Technical University \(AKTU\), Uttar Pradesh) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 534 Tm (Third year | Expected graduation: 2028) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 516 Tm (Class 12 \(Senior Secondary Education\) | Passing year: 2024) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 498 Tm (Class 10 \(Secondary Education\) | Passing year: 2022) Tj T* ET
+.094118 .196078 .290196 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 470 Tm (TECHNICAL SKILLS) Tj T* ET
+.572549 .647059 .721569 RG
+.55 w
+n 54 463.5 m 541 463.5 l S
+.133333 .133333 .133333 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 448 Tm (Programming: ) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 125.12 448 Tm (Python, C, C++, JavaScript) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 430 Tm (Web development: ) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 145.68 430 Tm (HTML, CSS, JavaScript) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 412 Tm (Databases \(foundational\): ) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 179.57 412 Tm (SQL, PostgreSQL, DBMS) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 394 Tm (Tools and platforms \(familiarity\): ) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 212.36 394 Tm (Git, GitHub, Visual Studio Code, Vercel, Netlify) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 376 Tm (CS fundamentals: ) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 141.79 376 Tm (Data Structures and Algorithms \(DSA\), Computer Organization and Architecture,) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 359 Tm (Cybersecurity fundamentals) Tj T* ET
+.094118 .196078 .290196 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 334 Tm (PROJECTS) Tj T* ET
+.572549 .647059 .721569 RG
+.55 w
+n 54 327.5 m 541 327.5 l S
+.066667 .333333 .54902 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 309 Tm (Study Space) Tj T* ET
+.133333 .133333 .133333 rg
+BT 1 0 0 1 114.02 309 Tm ( - Student Productivity Planner) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 59 291 Tm (-) Tj T* ET
+BT 1 0 0 1 68 291 Tm (Study planner with task tracking, notes, a calendar, and a focus timer.) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 59 276 Tm (-) Tj T* ET
+BT 1 0 0 1 68 276 Tm (Includes browser storage and Firebase account sign-in and cloud sync functionality.) Tj T* ET
+.066667 .333333 .54902 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 238 Tm (Resume ATS) Tj T* ET
+.133333 .133333 .133333 rg
+BT 1 0 0 1 115.68 238 Tm ( - AI Resume Checker) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 59 222 Tm (-) Tj T* ET
+BT 1 0 0 1 68 222 Tm (Analyzes resume text and compares skills with a target job description.) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 59 207 Tm (-) Tj T* ET
+BT 1 0 0 1 68 207 Tm (Provides feedback, keyword evidence, and saved analysis history.) Tj T* ET
+.094118 .196078 .290196 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 183 Tm (CERTIFICATIONS) Tj T* ET
+.572549 .647059 .721569 RG
+.55 w
+n 54 176.5 m 541 176.5 l S
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 158 Tm (Data Structures with C - RCPL | December 2025) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 140 Tm (Cyber Job Simulation - Deloitte, Forage | June 2026) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.066667 .333333 .54902 rg
+BT 1 0 0 1 54 122 Tm (Software Engineering Job Simulation - Electronic Arts, Forage | November 2024) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 104 Tm (Employability Enhancement Workshop - MyAnatomy | 3 days) Tj T* ET
+ 
+
 endstream
 endobj
-13 0 obj
+12 0 obj
 <<
-/F1 14 0 R
-/F2 15 0 R
+/F1 13 0 R
+/F2 14 0 R
 >>
 endobj
-14 0 obj
+13 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -149,7 +297,7 @@ endobj
 /Type /Font
 >>
 endobj
-15 0 obj
+14 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -158,30 +306,50 @@ endobj
 /Type /Font
 >>
 endobj
+15 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+16 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 350.55275 706 519.49125 718 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057aman\055verma\055portfolio\055omega\056vercel\056app\057)
+>>
+/P 3 0 R
+>>
+endobj
 xref
-0 16
+0 17
 0000000000 65535 f 
 0000000015 00000 n 
-0000000054 00000 n 
-0000000113 00000 n 
-0000000162 00000 n 
-0000000419 00000 n 
-0000000584 00000 n 
-0000000765 00000 n 
-0000000965 00000 n 
-0000001153 00000 n 
-0000001355 00000 n 
-0000001550 00000 n 
-0000001920 00000 n 
-0000004099 00000 n 
-0000004143 00000 n 
-0000004251 00000 n 
+0000000064 00000 n 
+0000000123 00000 n 
+0000000386 00000 n 
+0000000551 00000 n 
+0000000732 00000 n 
+0000000935 00000 n 
+0000001127 00000 n 
+0000001329 00000 n 
+0000001523 00000 n 
+0000001893 00000 n 
+0000008038 00000 n 
+0000008082 00000 n 
+0000008190 00000 n 
+0000008303 00000 n 
+0000008343 00000 n 
 trailer
 <<
-/Size 16
-/Root 3 0 R
-/Info 1 0 R
+/Size 17
+/Root 1 0 R
+/Info 15 0 R
 >>
 startxref
-4364
+8570
 %%EOF
