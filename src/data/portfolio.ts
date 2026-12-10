@@ -96,7 +96,7 @@ export const certifications: Certification[] = [
   { issuer: 'Deloitte · Forage', name: 'Cyber Job Simulation' },
   { issuer: 'RCPL', name: 'Data Structures with C' },
   { issuer: 'Electronic Arts · Forage', name: 'Software Engineering Job Simulation', link: 'https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/j43dGscQHtJJ57N54/a77WE3de8qrxWferQ_j43dGscQHtJJ57N54_oA2tPMd2mYXYTDytk_1731736407090_completion_certificate.pdf' },
-  { issuer: 'MyAnatomy', name: 'Employability Enhancement Workshop' },
+  { issuer: 'GUVI', name: 'Build & Deploy AI Applications with Docker & Kubernetes', link: 'https://www.guvi.in/share-certificate/o49121z8qF6t761975' },
 ];
 export const achievements: Achievement[] = [
   { id: 'study', title: 'Study Space', org: 'Personal project', detail: 'A planner for tasks, notes and focused study sessions.', laurel: 'Productivity' },
@@ -124,7 +124,7 @@ export const seasons: Season[] = [
   { number: 2, title: 'Computer Science', period: 'Expected 2028', synopsis: education[0].school, episodes: [
     { code:'S02 E01', title:education[0].degree, description:'Third-year engineering student in Uttar Pradesh.', tags:['B.Tech','CSE'], runtime:'Expected 2028', palette:violet }] },
   { number: 3, title: 'Applied Learning', period: 'Courses & simulations', synopsis:'Programming, cybersecurity and software engineering beyond the classroom.', episodes: certifications.map((c,i) => ({
-    code:'S03 E0' + (i+1), title:c.name, description:c.issuer, tags:[c.name], runtime:['June 2026','December 2025','November 2024','3 days'][i], palette:amber })) },
+    code:'S03 E0' + (i+1), title:c.name, description:c.issuer, tags:[c.name], runtime:['June 2026','December 2025','November 2024','Verified credential'][i], palette:amber })) },
   { number: 4, title: 'The Originals', period: 'Project collection', synopsis:'Two tools for studying and applying to jobs.', episodes:projects.map((p,i) => ({
     code:'S04 E0' + (i+1), title:p.title, description:p.logline, tags:p.stack, runtime:p.format, palette:p.palette })) },
   { number: 5, title: 'What’s Next', period:'Now', synopsis:'Taking the next step into software development.', episodes:[

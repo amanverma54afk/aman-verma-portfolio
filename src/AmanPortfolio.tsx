@@ -22,7 +22,7 @@ const credentials = [
   { name: 'Cyber Job Simulation', issuer: 'Deloitte · Forage', when: 'June 2026' },
   { name: 'Data Structures with C', issuer: 'RCPL', when: 'December 2025' },
   { name: 'Software Engineering Job Simulation', issuer: 'Electronic Arts · Forage', when: 'November 2024', url: 'https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/j43dGscQHtJJ57N54/a77WE3de8qrxWferQ_j43dGscQHtJJ57N54_oA2tPMd2mYXYTDytk_1731736407090_completion_certificate.pdf' },
-  { name: 'Employability Enhancement Workshop', issuer: 'MyAnatomy', when: '3 days' },
+  { name: 'Build & Deploy AI Applications with Docker & Kubernetes', issuer: 'GUVI', when: 'Verified credential', url: 'https://www.guvi.in/share-certificate/o49121z8qF6t761975' },
 ];
 
 export default function App() {
