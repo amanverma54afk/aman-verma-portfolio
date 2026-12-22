@@ -1,7 +1,7 @@
 # AMAN — THE SERIES
 
 A cinematic, streaming-inspired portfolio for **Aman Verma**: Computer Science and Engineering student at AKTU and aspiring software developer.
-[Live portfolio](https://aman-verma-portfolio-omega.vercel.app/)
+[Live portfolio](https://aman-verma-portfolio-xt59.vercel.app/)
 
 Every section is an episode, every project is an Original, and the whole site plays like a series.
 
